@@ -1,0 +1,117 @@
+{
+  "semester": "Fall 2026",
+  "program": "BS AI, section BAI-3C",
+  "timezone": "Asia/Karachi",
+  "study_window": {"start": "2026-12-06", "end": "2027-01-01"},
+  "assumptions": [
+    "Each final is assumed to take about 55% of its content from AFTER Mid 2, and the rest from Mid 1 and Mid 2. See phase_shares in each course. Per-unit exam share = phase share divided by the number of units in that phase, so units after Mid 2 carry more marks each.",
+    "Which unit belongs to Mid 1, Mid 2 or after Mid 2 (the 'phase' field) is my guess from the weekly schedules. Edit it if your teacher's boundaries are different.",
+    "Data Structures units marked 'cross' (classic problems, labs and Classroom practice) touch all parts of the course, so they get a small fixed 5% share.",
+    "Only the final exam is still pending in each course. Mids, quizzes and assignments are already done.",
+    "est_hours and difficulty are first guesses, edit them to match how you actually study.",
+    "The Quran course is one course with one exam. The transcript shows two 1-credit entries, so credit_hours is 2. Units come from the book Muallam-ul-Quran Jild 1, units 1 to 3; which unit falls in which midterm is unknown, so all three share the marks equally.",
+    "default_study_hours_per_day is only a placeholder, set the real value in the app."
+  ],
+  "default_study_hours_per_day": 6,
+  "grading_scheme": {"assignments": 10, "quizzes": 10, "midterm_1": 15, "midterm_2": 15, "final": 50},
+  "courses": [
+    {
+      "code": "CS2001", "name": "Data Structures", "credit_hours": 3,
+      "final_exam": {"date": "2026-12-15", "start": "09:00", "end": "12:00"},
+      "remaining_assessments": ["final"],
+      "phase_shares": {"mid1": 20, "mid2": 20, "post_mid2": 55, "cross": 5},
+      "units": [
+        {"id": "DS-01", "name": "Foundations and algorithm analysis", "covers": "ADT, pointers, Rule of Three, DMA, safe and jagged arrays, Big-Oh and time complexity", "difficulty": 2, "est_hours": 4, "phase": "mid1"},
+        {"id": "DS-02", "name": "Elementary sorting", "covers": "bubble (with flag), insertion, selection, shell, comb", "difficulty": 2, "est_hours": 3, "phase": "mid1"},
+        {"id": "DS-03", "name": "Linked lists", "covers": "singly, doubly and circular lists: insert, delete, search, traverse", "difficulty": 4, "est_hours": 7, "phase": "mid1"},
+        {"id": "DS-04", "name": "Stacks and queues", "covers": "array and linked implementations, circular queue, applications", "difficulty": 3, "est_hours": 4, "phase": "mid1"},
+        {"id": "DS-05", "name": "Recursion and backtracking", "covers": "recursion types, base case, N-Queens, rat in a maze", "difficulty": 4, "est_hours": 5, "phase": "mid2"},
+        {"id": "DS-06", "name": "Advanced sorting", "covers": "quick sort, merge sort, radix and counting sort", "difficulty": 3, "est_hours": 3, "phase": "mid2"},
+        {"id": "DS-07", "name": "Trees, binary trees and BST", "covers": "terminology, tree types, CRUD operations, BFS and DFS traversals", "difficulty": 4, "est_hours": 6, "phase": "mid2"},
+        {"id": "DS-08", "name": "Heaps and priority queues", "covers": "min and max heap, heap sort, priority queues", "difficulty": 3, "est_hours": 4, "phase": "post_mid2"},
+        {"id": "DS-09", "name": "AVL trees", "covers": "balance factor, rotations, insertion and deletion", "difficulty": 5, "est_hours": 6, "phase": "post_mid2"},
+        {"id": "DS-10", "name": "Graphs", "covers": "representations, BFS and DFS, Dijkstra, spanning trees, Prim, Kruskal", "difficulty": 4, "est_hours": 7, "phase": "post_mid2"},
+        {"id": "DS-11", "name": "Hashing", "covers": "hash functions, collision resolution, rehashing, load factor", "difficulty": 3, "est_hours": 3, "phase": "post_mid2"},
+        {"id": "DS-12", "name": "Classic problems", "covers": "reverse linked list, middle node, infix to postfix, Tower of Hanoi, GCD, McCarthy 91, factorial, binary to decimal", "difficulty": 3, "est_hours": 3, "phase": "cross"},
+        {"id": "DS-13", "name": "Labs 1-12 and Classroom practice", "covers": "redo lab tasks and Google Classroom examples and practice questions", "difficulty": 3, "est_hours": 4, "phase": "cross"}
+      ]
+    },
+    {
+      "code": "AI2001", "name": "Programming for AI", "credit_hours": 3,
+      "final_exam": {"date": "2026-12-18", "start": "09:00", "end": "12:00"},
+      "remaining_assessments": ["final"],
+      "phase_shares": {"mid1": 22.5, "mid2": 22.5, "post_mid2": 55},
+      "units": [
+        {"id": "PAI-01", "name": "Python basics and data structures", "covers": "variables, operators, lists, dictionaries, tuples, sets", "difficulty": 1, "est_hours": 2, "phase": "mid1"},
+        {"id": "PAI-02", "name": "Functions", "covers": "custom functions, arguments, scope, zip, enumerate, lambda", "difficulty": 2, "est_hours": 2, "phase": "mid1"},
+        {"id": "PAI-03", "name": "Object-oriented programming", "covers": "classes, objects, inheritance, encapsulation, polymorphism", "difficulty": 3, "est_hours": 3, "phase": "mid1"},
+        {"id": "PAI-04", "name": "Files, JSON and APIs", "covers": "reading and writing CSV, TXT, JSON, web APIs", "difficulty": 2, "est_hours": 2, "phase": "mid1"},
+        {"id": "PAI-05", "name": "NumPy", "covers": "N-dimensional arrays and numerical operations", "difficulty": 3, "est_hours": 3, "phase": "mid2"},
+        {"id": "PAI-06", "name": "Pandas", "covers": "Series, DataFrames, cleaning, filtering, grouping, merging", "difficulty": 3, "est_hours": 4, "phase": "mid2"},
+        {"id": "PAI-07", "name": "Matplotlib and Seaborn", "covers": "line, bar, scatter, histogram plots, Seaborn statistical graphics", "difficulty": 2, "est_hours": 2, "phase": "mid2"},
+        {"id": "PAI-08", "name": "Machine Learning I", "covers": "week 10 material", "difficulty": 4, "est_hours": 4, "phase": "mid2"},
+        {"id": "PAI-09", "name": "Machine Learning II", "covers": "week 12 material", "difficulty": 4, "est_hours": 4, "phase": "post_mid2"},
+        {"id": "PAI-10", "name": "Neural networks basics", "covers": "multi-layer perceptron, data flow through hidden layers", "difficulty": 3, "est_hours": 2, "phase": "post_mid2"},
+        {"id": "PAI-11", "name": "Computer vision basics", "covers": "OpenCV: loading, cropping, grayscale, resizing, normalising, batching", "difficulty": 3, "est_hours": 2, "phase": "post_mid2"},
+        {"id": "PAI-12", "name": "Transformer basics", "covers": "encoder-decoder architecture and self-attention, conceptually", "difficulty": 3, "est_hours": 2, "phase": "post_mid2"}
+      ]
+    },
+    {
+      "code": "MT1004", "name": "Linear Algebra", "credit_hours": 3,
+      "final_exam": {"date": "2026-12-22", "start": "09:00", "end": "12:00"},
+      "remaining_assessments": ["final"],
+      "phase_shares": {"mid1": 22.5, "mid2": 22.5, "post_mid2": 55},
+      "units": [
+        {"id": "LA-01", "name": "Linear systems and row operations", "covers": "sections 1.1 to 1.3: systems, matrix form, Gaussian and Gauss-Jordan elimination", "difficulty": 3, "est_hours": 4, "phase": "mid1"},
+        {"id": "LA-02", "name": "Matrices, inverses and transformations", "covers": "sections 1.5 to 1.8: elementary matrices, inverses, special matrices, linear transformations", "difficulty": 3, "est_hours": 4, "phase": "mid1"},
+        {"id": "LA-03", "name": "Applications and determinants", "covers": "sections 1.10, 2.1 to 2.3: network analysis, interpolation, cofactors, Cramer's rule", "difficulty": 3, "est_hours": 3, "phase": "mid1"},
+        {"id": "LA-04", "name": "Vector spaces and subspaces", "covers": "sections 4.1 and 4.2", "difficulty": 4, "est_hours": 2.5, "phase": "mid1"},
+        {"id": "LA-05", "name": "Spanning and linear independence", "covers": "sections 4.3 and 4.4", "difficulty": 4, "est_hours": 2.5, "phase": "mid2"},
+        {"id": "LA-06", "name": "Bases, coordinates and dimension", "covers": "sections 4.5 and 4.6", "difficulty": 4, "est_hours": 4, "phase": "mid2"},
+        {"id": "LA-07", "name": "Matrix spaces, rank and nullity", "covers": "sections 4.8 and 4.9: row, column, null space, rank-nullity theorem", "difficulty": 4, "est_hours": 4, "phase": "mid2"},
+        {"id": "LA-08", "name": "Eigenvalues and diagonalization", "covers": "sections 5.1 and 5.2", "difficulty": 4, "est_hours": 5, "phase": "mid2"},
+        {"id": "LA-09", "name": "Inner product spaces and orthogonality", "covers": "sections 6.1 and 6.2", "difficulty": 4, "est_hours": 4, "phase": "post_mid2"},
+        {"id": "LA-10", "name": "Gram-Schmidt and QR decomposition", "covers": "section 6.3", "difficulty": 4, "est_hours": 3, "phase": "post_mid2"},
+        {"id": "LA-11", "name": "Orthogonal matrices and orthogonal diagonalization", "covers": "sections 7.1 and 7.2", "difficulty": 4, "est_hours": 3, "phase": "post_mid2"},
+        {"id": "LA-12", "name": "Quadratic forms, complex matrices, SVD, Markov chains", "covers": "sections 7.3, 7.5, 9.4, 5.5", "difficulty": 4, "est_hours": 4, "phase": "post_mid2"}
+      ]
+    },
+    {
+      "code": "EE2003", "name": "Computer Organization and Assembly Language", "credit_hours": 3,
+      "final_exam": {"date": "2026-12-29", "start": "09:00", "end": "12:00"},
+      "remaining_assessments": ["final"],
+      "phase_shares": {"mid1": 22.5, "mid2": 22.5, "post_mid2": 55},
+      "units": [
+        {"id": "COAL-01", "name": "Intro to architecture and assembly", "covers": "applications, assemble-link-execute cycle, virtual machine, machine levels", "difficulty": 1, "est_hours": 2, "phase": "mid1"},
+        {"id": "COAL-02", "name": "Microcomputer and Intel 80x86", "covers": "components, processor architecture, modes of operation, execution environment", "difficulty": 2, "est_hours": 2, "phase": "mid1"},
+        {"id": "COAL-03", "name": "Assembly fundamentals", "covers": "literals, identifiers, directives vs instructions, defining data, symbolic constants", "difficulty": 2, "est_hours": 3, "phase": "mid1"},
+        {"id": "COAL-04", "name": "Data transfer, addressing and arithmetic", "covers": "data transfer, addressing modes, arithmetic, operators and directives", "difficulty": 3, "est_hours": 4, "phase": "mid1"},
+        {"id": "COAL-05", "name": "Control transfer, arrays and loops", "covers": "jumps, loops, arrays", "difficulty": 3, "est_hours": 3, "phase": "mid1"},
+        {"id": "COAL-06", "name": "Procedures and the stack", "covers": "runtime stack, PUSH and POP, procedures", "difficulty": 3, "est_hours": 3, "phase": "mid2"},
+        {"id": "COAL-07", "name": "Conditional processing", "covers": "boolean and comparison instructions, conditional jumps, loop structures, high-level constructs", "difficulty": 4, "est_hours": 5, "phase": "mid2"},
+        {"id": "COAL-08", "name": "Shifts, multiply, divide, extended arithmetic", "covers": "shift and rotate, MUL and DIV, extended addition and subtraction", "difficulty": 3, "est_hours": 3, "phase": "mid2"},
+        {"id": "COAL-09", "name": "Advanced procedures", "covers": "stack frames, recursion, INVOKE, ADDR, PROC, PROTO", "difficulty": 4, "est_hours": 4, "phase": "post_mid2"},
+        {"id": "COAL-10", "name": "Strings and arrays", "covers": "string primitive instructions, two-dimensional arrays", "difficulty": 4, "est_hours": 4, "phase": "post_mid2"},
+        {"id": "COAL-11", "name": "Machine language translation", "covers": "instruction formats, encoding, how an assembler works, map file and memory map", "difficulty": 3, "est_hours": 3, "phase": "post_mid2"},
+        {"id": "COAL-12", "name": "CISC vs RISC and MIPS intro", "covers": "CISC vs RISC, introduction to MIPS assembly", "difficulty": 2, "est_hours": 2, "phase": "post_mid2"}
+      ]
+    },
+    {
+      "code": "SS1021/SS1022", "name": "Understanding of Holy Quran / Intro to Major World Religions (one course, one exam)", "credit_hours": 2,
+      "final_exam": {"date": "2027-01-01", "start": "09:00", "end": "12:00"},
+      "remaining_assessments": ["final"],
+      "syllabus_confirmed": false,
+      "phase_shares": {"all": 100},
+      "units": [
+        {"id": "QRN-01", "name": "Muallam-ul-Quran Jild 1, Unit 1", "covers": "Dr Abdur Rehman Bashir", "difficulty": 2, "est_hours": 3, "phase": "all"},
+        {"id": "QRN-02", "name": "Muallam-ul-Quran Jild 1, Unit 2", "covers": "Dr Abdur Rehman Bashir", "difficulty": 2, "est_hours": 3, "phase": "all"},
+        {"id": "QRN-03", "name": "Muallam-ul-Quran Jild 1, Unit 3", "covers": "Dr Abdur Rehman Bashir", "difficulty": 2, "est_hours": 3, "phase": "all"}
+      ]
+    }
+  ],
+  "labs": [
+    {"code": "AI2001-LAB", "name": "Programming for AI Lab", "credit_hours": 1, "note": "project review assessment in dead week, date to be confirmed"},
+    {"code": "CL2001", "name": "Data Structures Lab", "credit_hours": 1},
+    {"code": "EL2003", "name": "COAL Lab", "credit_hours": 1}
+  ]
+}
