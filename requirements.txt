@@ -1,0 +1,8 @@
+streamlit>=1.35
+ortools>=9.9
+pandas>=2.0
+matplotlib>=3.8
+icalendar>=6.0
+pytest>=8.0
+tzdata
+scikit-learn>=1.4
